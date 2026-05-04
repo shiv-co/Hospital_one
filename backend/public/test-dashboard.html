@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Backend Health Check</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 32px; }
+    .card { max-width: 860px; margin: 0 auto; background: white; border-radius: 20px; padding: 32px; box-shadow: 0 20px 50px rgba(15,23,42,0.08); }
+    h1 { margin-top: 0; }
+    button { background: #0284c7; color: white; border: 0; border-radius: 12px; padding: 14px 22px; font-size: 16px; font-weight: 700; cursor: pointer; }
+    button:disabled { opacity: 0.6; cursor: wait; }
+    ul { list-style: none; padding: 0; margin-top: 24px; }
+    li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 16px; border: 1px solid #e2e8f0; border-radius: 12px; margin-bottom: 12px; }
+    .passed { color: #15803d; font-weight: 700; }
+    .failed { color: #b91c1c; font-weight: 700; }
+    .muted { color: #64748b; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Backend Health Check</h1>
+    <p class="muted">Run the reusable clinic backend API checks visually.</p>
+    <button id="runTestsBtn">Run All API Tests</button>
+    <ul id="results"></ul>
+  </div>
+  <script src="/js/test-dashboard.js"></script>
+</body>
+</html>
